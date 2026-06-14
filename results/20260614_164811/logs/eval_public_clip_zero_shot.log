@@ -1,0 +1,36 @@
+INFO: Loading CLIP checkpoint: openai/clip-vit-base-patch32
+INFO: HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json "HTTP/1.1 200 OK"
+INFO: HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 71709.82it/s]
+INFO: Evaluating CLIP zero-shot on data_public/test (1800 images).
+clip:   0%|          | 0/29 [00:00<?, ?it/s]INFO: HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32 "HTTP/1.1 200 OK"
+INFO: HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/main "HTTP/1.1 200 OK"
+INFO: HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/discussions?p=0 "HTTP/1.1 200 OK"
+INFO: HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/refs%2Fpr%2F66 "HTTP/1.1 200 OK"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+INFO: HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors "HTTP/1.1 302 Found"
+clip:   3%|▎         | 1/29 [00:01<00:47,  1.70s/it]clip:   7%|▋         | 2/29 [00:02<00:33,  1.23s/it]clip:  10%|█         | 3/29 [00:03<00:28,  1.09s/it]clip:  14%|█▍        | 4/29 [00:04<00:25,  1.02s/it]clip:  17%|█▋        | 5/29 [00:05<00:22,  1.04it/s]clip:  21%|██        | 6/29 [00:06<00:20,  1.12it/s]clip:  24%|██▍       | 7/29 [00:06<00:18,  1.18it/s]clip:  28%|██▊       | 8/29 [00:07<00:17,  1.22it/s]clip:  31%|███       | 9/29 [00:08<00:16,  1.25it/s]clip:  34%|███▍      | 10/29 [00:08<00:14,  1.32it/s]clip:  38%|███▊      | 11/29 [00:09<00:12,  1.40it/s]clip:  41%|████▏     | 12/29 [00:10<00:11,  1.46it/s]clip:  45%|████▍     | 13/29 [00:10<00:10,  1.51it/s]clip:  48%|████▊     | 14/29 [00:11<00:09,  1.54it/s]clip:  52%|█████▏    | 15/29 [00:12<00:09,  1.44it/s]clip:  55%|█████▌    | 16/29 [00:13<00:09,  1.37it/s]clip:  59%|█████▊    | 17/29 [00:13<00:09,  1.32it/s]clip:  62%|██████▏   | 18/29 [00:14<00:08,  1.29it/s]clip:  66%|██████▌   | 19/29 [00:15<00:07,  1.30it/s]clip:  69%|██████▉   | 20/29 [00:16<00:06,  1.41it/s]clip:  72%|███████▏  | 21/29 [00:16<00:05,  1.49it/s]clip:  76%|███████▌  | 22/29 [00:17<00:04,  1.56it/s]clip:  79%|███████▉  | 23/29 [00:17<00:03,  1.62it/s]clip:  83%|████████▎ | 24/29 [00:18<00:03,  1.55it/s]clip:  86%|████████▌ | 25/29 [00:19<00:02,  1.43it/s]clip:  90%|████████▉ | 26/29 [00:20<00:02,  1.36it/s]clip:  93%|█████████▎| 27/29 [00:20<00:01,  1.29it/s]clip:  97%|█████████▋| 28/29 [00:21<00:00,  1.28it/s]clip: 100%|██████████| 29/29 [00:21<00:00,  1.71it/s]clip: 100%|██████████| 29/29 [00:21<00:00,  1.32it/s]
+INFO: Saved CLIP outputs. accuracy=0.6778 macro_f1=0.6533 other_rejection_rate=0.0000

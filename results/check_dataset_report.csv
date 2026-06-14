@@ -1,0 +1,56 @@
+check,status,split,target_label,value,detail
+class_folder_exists,PASS,train,screenshot,1,data_public/train/screenshot
+min_images_per_class,PASS,train,screenshot,1500,Required >= 1
+class_folder_exists,PASS,train,document,1,data_public/train/document
+min_images_per_class,PASS,train,document,1500,Required >= 1
+class_folder_exists,PASS,train,food,1,data_public/train/food
+min_images_per_class,PASS,train,food,1500,Required >= 1
+class_folder_exists,PASS,train,people,1,data_public/train/people
+min_images_per_class,PASS,train,people,1500,Required >= 1
+class_folder_exists,PASS,train,place,1,data_public/train/place
+min_images_per_class,PASS,train,place,1500,Required >= 1
+class_folder_exists,PASS,train,object,1,data_public/train/object
+min_images_per_class,PASS,train,object,1500,Required >= 1
+class_folder_exists,PASS,val,screenshot,1,data_public/val/screenshot
+min_images_per_class,PASS,val,screenshot,300,Required >= 1
+class_folder_exists,PASS,val,document,1,data_public/val/document
+min_images_per_class,PASS,val,document,300,Required >= 1
+class_folder_exists,PASS,val,food,1,data_public/val/food
+min_images_per_class,PASS,val,food,300,Required >= 1
+class_folder_exists,PASS,val,people,1,data_public/val/people
+min_images_per_class,PASS,val,people,300,Required >= 1
+class_folder_exists,PASS,val,place,1,data_public/val/place
+min_images_per_class,PASS,val,place,300,Required >= 1
+class_folder_exists,PASS,val,object,1,data_public/val/object
+min_images_per_class,PASS,val,object,300,Required >= 1
+class_folder_exists,PASS,test,screenshot,1,data_public/test/screenshot
+min_images_per_class,PASS,test,screenshot,300,Required >= 1
+class_folder_exists,PASS,test,document,1,data_public/test/document
+min_images_per_class,PASS,test,document,300,Required >= 1
+class_folder_exists,PASS,test,food,1,data_public/test/food
+min_images_per_class,PASS,test,food,300,Required >= 1
+class_folder_exists,PASS,test,people,1,data_public/test/people
+min_images_per_class,PASS,test,people,300,Required >= 1
+class_folder_exists,PASS,test,place,1,data_public/test/place
+min_images_per_class,PASS,test,place,300,Required >= 1
+class_folder_exists,PASS,test,object,1,data_public/test/object
+min_images_per_class,PASS,test,object,300,Required >= 1
+corrupted_images,PASS,train,screenshot,0,
+corrupted_images,PASS,train,document,0,
+corrupted_images,PASS,train,food,0,
+corrupted_images,PASS,train,people,0,
+corrupted_images,PASS,train,place,0,
+corrupted_images,PASS,train,object,0,
+corrupted_images,PASS,val,screenshot,0,
+corrupted_images,PASS,val,document,0,
+corrupted_images,PASS,val,food,0,
+corrupted_images,PASS,val,people,0,
+corrupted_images,PASS,val,place,0,
+corrupted_images,PASS,val,object,0,
+corrupted_images,PASS,test,screenshot,0,
+corrupted_images,PASS,test,document,0,
+corrupted_images,PASS,test,food,0,
+corrupted_images,PASS,test,people,0,
+corrupted_images,PASS,test,place,0,
+corrupted_images,PASS,test,object,0,
+duplicate_hash_across_splits,PASS,,,0,No identical hashes across train/val/test.
